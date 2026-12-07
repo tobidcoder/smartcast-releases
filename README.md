@@ -21,7 +21,7 @@
 | **Preview, then Live** | Everything is staged in Preview first. Font and size you set in Preview carry to Live. |
 | **Bring in your own files** | PDF, PowerPoint, Word, text, pictures, video and sound. Files stay where they are on your computer. Nothing is uploaded. |
 | **Search your computer** | Type part of a file name and SmartCast finds it. Add it with one click. |
-| **Songs and lyrics** | Follows the song being sung and turns the slides. Find lyrics online, add them to your library, or paste your own. |
+| **Songs and lyrics** | Preview and Live monitors on the Songs page, just like Scriptures. Follows the song being sung and turns the slides. Not in your library? Search online, paste a link to a lyrics page, upload or drop lyrics files, or paste your own. |
 | **Long verses split cleanly** | Long verses are divided into parts that stay big enough to read from the back. |
 | **Live font and size** | Change the font style and size on Preview or Live in real time, with Previous and Next beside it. |
 | **History of everything shown** | Every verse, slide and song that went live is kept, grouped by day. Search it and show anything again. |
@@ -29,8 +29,10 @@
 | **Streaming gear** | OBS and vMix browser sources, NDI on the network (beta), and a Smart TV page with a QR code. |
 | **Run order and timer** | Plan the service, step through it, and give the speaker a countdown. |
 | **Alerts** | Short notices over every screen: nursery call, parking, change of plan. |
-| **Themes** | 20 built-in looks and layouts with animated light, safe-zone guides, and your own pictures or videos. |
-| **Ten free English Bibles built in** | KJV, BSB, MSB, WEB, ASV, BBE, YLT, Darby, Geneva and Webster. 1,300+ more in over 1,000 languages, downloaded from inside the app. NIV, NKJV, ESV, NLT and NASB are copyrighted and cannot ship with any app: add them from a file your church is licensed to use. |
+| **Themes** | 20 built-in looks (Snowfall is the default) and layouts with animated light, safe-zone guides, and your own pictures or videos. |
+| **19 free English Bibles built in** | KJV, KJV 2000, KJV Cambridge, BSB, MSB, WEB (four editions), World Messianic, ASV, BBE, YLT, Darby, Geneva, Webster, Revised Version and unfoldingWord Literal. Search any of them by name. |
+| **1,296 more translations in 1,021 languages** | Download from inside the app, free, from the eBible.org catalogue. NIV, NKJV, ESV, NLT and NASB are copyrighted and cannot ship with any app: add them from a file your church is licensed to use. |
+| **Highlight words on screen** | Select words on Preview or Live and they light up in the colour you pick. Highlights on Preview carry over when you take it live. |
 | **Search that understands you** | Type "Matthew 1711", "Genesis 28.10", "Mathew 5:3", "john 3:16 in the bsb" or a few words of a verse, even with a word wrong. Naming a version switches to it. |
 | **Choose your audio source** | Pick the sound-desk feed, an audio interface or a microphone. Presets for a clean desk feed, a room microphone or a noisy laptop, a volume boost, and a live level meter. |
 | **Private by design** | Bibles, songs, files and the speech engine live on your computer. After registration, a whole service can run with no internet. |
@@ -76,10 +78,12 @@ Every verse, song slide and file page is kept with the time it was shown. Press 
 
 ![History list of verses, songs and slides shown today](images/07-history-everything-that-went-live.jpg)
 
-### 8. Songs that follow the singing
-Pick a song and its verses appear as slides. Turn on following and SmartCast moves the slide as the congregation sings.
+### 8. Songs: Preview, then Live
+Pick a song or click a slide and it goes to **Preview** first. Press **Take live** (or Enter), or double-click a slide to show it at once. Turn on following and SmartCast moves the slides as the congregation sings. In Semi-auto, a song the AI recognises waits in Preview for your yes.
 
-![Song library, verse slides and a live verse](images/08-songs-library-and-slides.jpg)
+Songs has the same tools as Scriptures: highlight words in a colour you pick (they carry over from Preview to Live), change the font and size, and step with Previous and Next or the arrow keys. The library header shows how many songs you have.
+
+![Songs page with Preview and Live monitors and the slide grid](images/25-songs-preview-and-live.jpg)
 
 ### 9. Outputs: one screen for each job
 Main screen for the congregation, a lower third for the stream, a stage monitor for the platform. Each can have its own theme.
@@ -134,21 +138,32 @@ Choose Manual, Semi-auto or Auto, and set how sure the AI must be before it puts
 ![Settings with the AI level and confidence slider](images/14-settings-ai-and-church.jpg)
 
 ### 19. Bibles
-Ten free English Bibles come with SmartCast. Download more translations, or import one your church is licensed to use.
+19 free English Bibles come with SmartCast, and the library can download 1,296 more translations in 1,021 languages from eBible.org. You can also import one your church is licensed to use.
 
 ![Bible library with KJV, ASV and BSB included](images/15-bibles-translations.jpg)
 
-### 20. Smarter search, with the Bible version beside it
+### 20. Highlight words on Preview and Live
+Select words on the Preview or Live screen and they light up. Pick the colour in the box before the font menu. Highlights set on Preview go live with the verse, and you can add more on Live. Clear removes them.
+
+![Highlighted words on Preview and Live](images/highlight-preview-and-live.jpg)
+
+### 21. A calm, compact screen
+The Detected list scrolls on its own, so the page never jumps. Every button is a little smaller so the whole top bar fits on one row.
+
+![Detected list scrolling inside its panel, compact buttons](images/detected-inner-scroll.jpg)
+
+
+### 22. Smarter search, with the Bible version beside it
 Search, Browse, History and Files sit on one row with the Bible version. Type a glued number, a typo, a few words of a verse or a version name. A copyrighted version such as NKJV is explained instead of silently failing.
 
 ![Search for Matthew 1711 NKJV with the note about copyrighted versions](images/23-search-version-and-glued-numbers.jpg)
 
-### 21. Choose the audio source
-Pick the input, say what kind of sound it is, add a boost for a quiet source, and watch the level.
+### 23. Choose the audio source
+Pick the input, say what kind of sound it is, and watch the level. Inputs are grouped by type: sound desk and audio interface, USB microphone, Bluetooth and wireless, headset, built-in microphone, and virtual or loopback inputs. A +18 dB boost is on by default so soft voices are heard; lower it if the meter says too loud.
 
 ![Audio source, kind of sound, boost and input level](images/24-audio-source-quality-and-level.jpg)
 
-### 22. Control it from a phone
+### 24. Control it from a phone
 Scan the QR code on the same Wi-Fi. Show, hide, next, previous, black screen, or type a verse.
 
 <img src="images/19-phone-remote.jpg" alt="Phone remote with a verse box and Prev, Next, Hide and Black buttons" width="260">
@@ -240,7 +255,13 @@ When a chapter or verse number does not exist, SmartCast does not trust it. It p
 | Ctrl or Cmd + K | search |
 
 ### Songs
-Open Songs, choose **Find online**, search by title or "title - artist", open a result to read the words, and press **Add**. Check the lyrics before you project them. Use only songs your church is licensed for (for example with CCLI). You can also paste lyrics with **Add song**.
+- **Not in your library?** Type the title in the library search. A button offers to search online.
+- **Find online:** search by title or "title - artist". SmartCast looks at a public lyrics database, africangospellyrics.com and songsarchive.com, only when you press Search. Open a result to read the words and press **Add**, or **Add all**.
+- **Paste a link:** paste the address of a lyrics page into Find online and press Open. SmartCast reads the lyrics from that one page. Some sites block this.
+- **Upload or drop files:** press **Upload**, or drop files on the library. It reads .txt, .docx, .lrc and ChordPro (chords are removed), one song per file.
+- **Add song** lets you paste lyrics yourself.
+
+SmartCast does not copy whole lyrics sites into the app. Songs come in one at a time, when you ask. Check the words before you project them, and use only songs your church is licensed for (for example with CCLI).
 
 ### Connect to a projector, TV, OBS or vMix
 - **Projector or HDMI screen:** turn on the Main screen in Outputs and choose the display.
@@ -256,7 +277,7 @@ Themes has backgrounds, animated light, your own pictures or videos and layouts.
 ## Requirements
 - **Mac with Apple Silicon**, or **Windows (64-bit)**
 - A microphone, an audio interface, or a feed from your sound desk
-- Internet only for registration, extra Bible downloads, finding songs online and renewing the licence every few weeks
+- Internet only for registration, extra Bible downloads, finding songs online or from a link, and renewing the licence every few weeks
 
 Speech detection works in English. Bible text can be shown in 1,000+ languages, and the interface is available in English, Spanish, French and Portuguese.
 
@@ -295,7 +316,7 @@ Yes. Open the TV page in the TV's browser, or scan the QR code with a phone and 
 Yes. Scan the QR code in Outputs on the same Wi-Fi.
 
 **Is NIV, NKJV or ESV included?**
-No. Those are copyrighted, so no free app can include them. Ten free English Bibles are included (KJV, BSB, MSB, WEB, ASV, BBE, YLT, Darby, Geneva, Webster). You can import NIV, NKJV, ESV and others from a file your church is licensed to use.
+No. Those are copyrighted, so no free app can include them. 19 free English Bibles are included (KJV, KJV 2000, KJV Cambridge, BSB, MSB, four WEB editions, World Messianic, ASV, BBE, YLT, Darby, Geneva, Webster, Revised Version, unfoldingWord Literal), and 1,296 more translations in 1,021 languages can be downloaded free. You can import NIV, NKJV, ESV and others from a file your church is licensed to use.
 
 **Are the songs legal to project?**
 That is your church's responsibility. Many churches hold a CCLI licence. SmartCast does not grant song rights.
