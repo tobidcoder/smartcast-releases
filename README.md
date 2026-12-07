@@ -17,7 +17,7 @@
 | | |
 | --- | --- |
 | **AI that hears the verse** | Say "turn to John 3:16", quote the verse, or just read it. SmartCast finds it and shows it. Speech recognition runs on your computer. |
-| **You choose how much the AI does** | **Manual**, **Semi-auto** (it prepares, you press Take live) or **Auto**. Weak matches always wait in Preview for your yes. |
+| **You choose how much the AI does** | **Manual**, **Semi-auto** (it prepares, you press Take live) or **Auto**. In Auto, a match that is at least 75% sure goes live by itself. A less sure match (down to 50%) goes to Preview for your yes. |
 | **Preview, then Live** | Everything is staged in Preview first. Font and size you set in Preview carry to Live. |
 | **Bring in your own files** | PDF, PowerPoint, Word, text, pictures, video and sound. Files stay where they are on your computer. Nothing is uploaded. |
 | **Search your computer** | Type part of a file name and SmartCast finds it. Add it with one click. |
@@ -30,7 +30,9 @@
 | **Run order and timer** | Plan the service, step through it, and give the speaker a countdown. |
 | **Alerts** | Short notices over every screen: nursery call, parking, change of plan. |
 | **Themes** | 20 built-in looks and layouts with animated light, safe-zone guides, and your own pictures or videos. |
-| **Bibles** | Public-domain Bibles built in. 1,300+ more in over 1,000 languages, downloaded from inside the app. Add NIV, ESV and others from a file your church already has the right to use. |
+| **Ten free English Bibles built in** | KJV, BSB, MSB, WEB, ASV, BBE, YLT, Darby, Geneva and Webster. 1,300+ more in over 1,000 languages, downloaded from inside the app. NIV, NKJV, ESV, NLT and NASB are copyrighted and cannot ship with any app: add them from a file your church is licensed to use. |
+| **Search that understands you** | Type "Matthew 1711", "Genesis 28.10", "Mathew 5:3", "john 3:16 in the bsb" or a few words of a verse, even with a word wrong. Naming a version switches to it. |
+| **Choose your audio source** | Pick the sound-desk feed, an audio interface or a microphone. Presets for a clean desk feed, a room microphone or a noisy laptop, a volume boost, and a live level meter. |
 | **Private by design** | Bibles, songs, files and the speech engine live on your computer. After registration, a whole service can run with no internet. |
 
 ---
@@ -132,11 +134,21 @@ Choose Manual, Semi-auto or Auto, and set how sure the AI must be before it puts
 ![Settings with the AI level and confidence slider](images/14-settings-ai-and-church.jpg)
 
 ### 19. Bibles
-Public-domain Bibles are included. Download more translations, or import one your church is licensed to use.
+Ten free English Bibles come with SmartCast. Download more translations, or import one your church is licensed to use.
 
 ![Bible library with KJV, ASV and BSB included](images/15-bibles-translations.jpg)
 
-### 20. Control it from a phone
+### 20. Smarter search, with the Bible version beside it
+Search, Browse, History and Files sit on one row with the Bible version. Type a glued number, a typo, a few words of a verse or a version name. A copyrighted version such as NKJV is explained instead of silently failing.
+
+![Search for Matthew 1711 NKJV with the note about copyrighted versions](images/23-search-version-and-glued-numbers.jpg)
+
+### 21. Choose the audio source
+Pick the input, say what kind of sound it is, add a boost for a quiet source, and watch the level.
+
+![Audio source, kind of sound, boost and input level](images/24-audio-source-quality-and-level.jpg)
+
+### 22. Control it from a phone
 Scan the QR code on the same Wi-Fi. Show, hide, next, previous, black screen, or type a verse.
 
 <img src="images/19-phone-remote.jpg" alt="Phone remote with a verse box and Prev, Next, Hide and Black buttons" width="260">
@@ -208,6 +220,7 @@ Supported: PDF, PowerPoint (.pptx), Word (.docx), text (.txt, .md), pictures (PN
 | "John three sixteen" | shows John 3:16 |
 | "For God so loved the world…" | finds the verse from the words |
 | "Galatians" … "twelve, eight" | joins a book name and numbers heard a moment apart |
+| "Matthew seventeen eleven" | reads the glued number as Matthew 17:11 |
 | "next" / "go back" | next or previous part, then verse |
 | "next verse" / "go back two verses" | whole verses |
 | "go to verse ten" / "chapter eight verse twenty eight" | jumps there |
@@ -242,7 +255,7 @@ Themes has backgrounds, animated light, your own pictures or videos and layouts.
 
 ## Requirements
 - **Mac with Apple Silicon**, or **Windows (64-bit)**
-- A microphone, or a feed from your sound desk
+- A microphone, an audio interface, or a feed from your sound desk
 - Internet only for registration, extra Bible downloads, finding songs online and renewing the licence every few weeks
 
 Speech detection works in English. Bible text can be shown in 1,000+ languages, and the interface is available in English, Spanish, French and Portuguese.
@@ -258,7 +271,7 @@ Free church presentation software that listens to the speaker, finds the Bible v
 Yes, to use in your church, school or charity, and personally. There are no subscriptions. If it helps you, please donate.
 
 **Does the AI take over my screen?**
-Only if you choose Auto. In Manual and Semi-auto, nothing reaches the screen without your press. Weak matches always wait in Preview.
+Only if you choose Auto, and only for matches at least 75% sure (you can change the bar). Less sure matches wait in Preview. In Manual and Semi-auto, nothing reaches the screen without your press.
 
 **Does it need the internet during a service?**
 No. Bibles, songs and the speech engine are on your computer. Internet is only for registration, extra downloads, finding songs online and renewing the licence.
@@ -281,8 +294,8 @@ Yes. Open the TV page in the TV's browser, or scan the QR code with a phone and 
 **Can I control it from my phone?**
 Yes. Scan the QR code in Outputs on the same Wi-Fi.
 
-**Is NIV or ESV included?**
-No. Public-domain Bibles are included. Licensed translations can be imported from a file your church already has the right to use.
+**Is NIV, NKJV or ESV included?**
+No. Those are copyrighted, so no free app can include them. Ten free English Bibles are included (KJV, BSB, MSB, WEB, ASV, BBE, YLT, Darby, Geneva, Webster). You can import NIV, NKJV, ESV and others from a file your church is licensed to use.
 
 **Are the songs legal to project?**
 That is your church's responsibility. Many churches hold a CCLI licence. SmartCast does not grant song rights.
