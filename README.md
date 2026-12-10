@@ -72,13 +72,13 @@ Search online by title or paste a lyrics-page link. Search uses LRCLIB, Songs Ar
 
 ## See it in use
 
-The screenshots show screens from development builds. Use the steps above where an earlier screenshot shows a different control.
+These screenshots show the current desktop app with a sample church profile. The listening examples use replayed transcripts.
 
 ### Scripture and the operator workspace
 
 ![Long Scripture passage divided into readable parts](images/02-long-verse-divides-into-parts.jpg)
 
-[Live and Preview font controls](images/03-font-size-controls-preview-and-live.jpg) · [Word highlighting](images/highlight-preview-and-live.jpg) · [Scripture search](images/23-search-version-and-glued-numbers.jpg) · [Bible library](images/15-bibles-translations.jpg) · [Microphone and input level](images/24-audio-source-quality-and-level.jpg)
+[Live and Preview font controls](images/03-font-size-controls-preview-and-live.jpg) · [Word highlighting](images/highlight-preview-and-live.jpg) · [Scripture search](images/23-search-version-and-glued-numbers.jpg) · [Live transcript and detections](images/detected-inner-scroll.jpg) · [Reorder the Scripture queue](images/29-reorder-scripture-queue.jpg) · [Bible library](images/15-bibles-translations.jpg) · [Microphone and input level](images/24-audio-source-quality-and-level.jpg)
 
 ### Songs, presentations, and service planning
 
@@ -91,6 +91,10 @@ The screenshots show screens from development builds. Use the steps above where 
 ![SmartCast output selection with main screen, livestream, and stage options](images/09-outputs-screens.jpg)
 
 [Audience screen](images/16-audience-screen-output.jpg) · [Livestream lower third](images/17-livestream-lower-third-output.jpg) · [Stage monitor](images/18-stage-monitor-output.jpg) · [Themes and safe zones](images/10-themes-and-safe-zones.jpg) · [Phone remote](images/19-phone-remote.jpg) · [TV connection guide](images/20-connect-smart-tv-qr.jpg) · [NDI connection guide](images/22-connect-ndi-vmix-resolume.jpg)
+
+### Church setup and support
+
+[Church profile setup](images/26-church-setup.jpg) · [Choose church languages](images/28-church-languages.jpg) · [Listening and automation settings](images/14-settings-ai-and-church.jpg) · [Diagnostics and bug reports](images/27-diagnostics-and-support.jpg)
 
 ## Offline use, activation, and privacy
 
