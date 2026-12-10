@@ -41,7 +41,7 @@ Licensed editions such as NKJV or The Message can be used with an authorized fil
 
 ## Get started
 
-1. Get the installer for your computer when it is published. Current packaging produces unsigned installers, so macOS or Windows may ask you to confirm the install. [SmartCast releases](https://github.com/tobidcoder/smartcast-releases/releases)
+1. Get the installer for your computer from GitHub Releases. The installers are unsigned, so macOS or Windows may ask you to confirm the install. [SmartCast releases](https://github.com/tobidcoder/smartcast-releases/releases)
 2. Complete the church profile and choose the languages used at your services. In a build connected to Fless, confirm the church email, copy the key if needed, and select **Activate**. A distinct church contact can confirm their own address to receive the key. A build configured for local setup shows a key for that computer.
 3. Choose your input in **Settings → Listening**. Say “John three sixteen” and look for it in **Scriptures**.
 4. Choose **Semi-auto** to review suggestions before they go live, or **Auto** to let confident matches go live. **Manual** leaves presentation to you. Review **Preview** and select **Take live**.
